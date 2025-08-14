@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Abbas Ahmed
 
-<!--
-**abbasahmed36/abbasahmed36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 DevOps & Cloud Engineer  
+I design, build, and maintain reliable, secure, and scalable infrastructure.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Do
+- Build and manage cloud infrastructure using Infrastructure-as-Code.
+- Automate deployments with modern CI/CD pipelines.
+- Implement monitoring and observability solutions.
+- Improve security and compliance in cloud-native environments.
+
+## 🎯 Certifications
+- **Microsoft Certified: Azure Administrator Associate (AZ-104)**
+- **Certified Kubernetes Administrator (CKA)**
+- **Certified Kubernetes Application Developer (CKAD)**
+
+---
+
+## 🛠 Tech & Tools
+- **Cloud:** Azure, AWS, GCP
+- **Containers:** Docker, Kubernetes
+- **Automation:** Terraform, Ansible, CI/CD tools
+- **Monitoring:** Prometheus, Grafana, Alertmanager
+- **Scripting:** Bash, Python, PowerShell
+
+## 📬 Connect with Me
+[LinkedIn](linkedin.com/in/abbas-ahmed-5b7323258)  • [Email](abbaass.ahmed40@gmail.com)
